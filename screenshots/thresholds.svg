@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392"><style>
+  .bg{fill:#f6f7f9}.card{fill:#fff;stroke:#dfe3e8}
+  text{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#16181d}
+  .h1{font-size:26px;font-weight:700}.sub{font-size:15px;fill:#5b6470}
+  .h2{font-size:17px;font-weight:700}.row{font-size:15px}.muted{fill:#5b6470;font-size:13px}
+  .big{font-size:30px;font-weight:800}.ok{fill:#0f7a3d}.mid{fill:#8a5a00}.ng{fill:#a1271f}
+</style><rect class="bg" width="960" height="392"/><rect class="card" x="40" y="36" width="880" height="320" rx="14"/><text class="h1" x="64" y="84">Fixed thresholds, printed on every sheet</text><text class="row" x="64" y="132" style="font-weight:700">Volume / market cap</text><text class="row muted" x="64" y="154">strong &gt;= 5% · ok 1-5% · thin &lt; 1%</text><text class="row" x="64" y="176" style="font-weight:700">Top-pool reserve / market cap</text><text class="row muted" x="64" y="198">deep &gt;= 2% · ok 0.5-2% · thin &lt; 0.5%</text><text class="row" x="64" y="220" style="font-weight:700">Top-10 holder share</text><text class="row muted" x="64" y="242">spread &lt;= 25% · mixed 25-45% · concentrated &gt; 45%</text><text class="row" x="64" y="264" style="font-weight:700">Missing data</text><text class="row muted" x="64" y="286">shown as unavailable, never filled in as zero</text><text class="row" x="64" y="308" style="font-weight:700">Cross-check</text><text class="row muted" x="64" y="330">Solana RPC supply + mint/freeze authority vs CoinGecko</text></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="372" viewBox="0 0 960 372"><style>
+  .bg{fill:#f6f7f9}.card{fill:#fff;stroke:#dfe3e8}
+  text{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#16181d}
+  .h1{font-size:26px;font-weight:700}.sub{font-size:15px;fill:#5b6470}
+  .h2{font-size:17px;font-weight:700}.row{font-size:15px}.muted{fill:#5b6470;font-size:13px}
+  .big{font-size:30px;font-weight:800}.ok{fill:#0f7a3d}.mid{fill:#8a5a00}.ng{fill:#a1271f}
+</style><rect class="bg" width="960" height="372"/>
+<rect class="card" x="40" y="36" width="880" height="300" rx="14"/>
+<text class="h1" x="64" y="84">Solana Verdict</text>
+<text class="sub" x="64" y="112">Paste a Solana token mint. The agent checks whether its move is backed by</text>
+<text class="sub" x="64" y="134">volume, liquidity and holder spread — every number traced to CoinGecko</text>
+<text class="sub" x="64" y="156">onchain data and a Solana RPC cross-check. No hype, no invented figures.</text>
+<rect x="64" y="180" width="640" height="46" rx="8" fill="#fff" stroke="#c9ced6"/>
+<text class="row muted" x="78" y="209">DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263</text>
+<rect x="716" y="180" width="120" height="46" rx="8" fill="#0f7a3d"/>
+<text class="row" x="776" y="209" text-anchor="middle" fill="#fff" style="fill:#fff;font-weight:700">Judge it</text>
+<text class="muted" x="64" y="258">Try:  BONK   USDC   WIF</text>
+<text class="muted" x="64" y="300">GET /api/verdict?token=&lt;mint&gt; returns the same sheet as JSON.</text>
+</svg>

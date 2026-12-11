@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>判定シート: Bonk (BONK)</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; color: #16213a; background: #f7f8fa; }
+  header, section { background: #fff; border: 1px solid #dde2ea; border-radius: 12px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; }
+  h1 { font-size: 1.4rem; margin: 0 0 .3rem; }
+  h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid #eef1f5; font-size: .95rem; }
+  th { color: #5a6a85; font-weight: 600; width: 55%; }
+  .verdict { font-size: 1.6rem; font-weight: 700; }
+  .badge { font-size: .8rem; padding: .15rem .6rem; border-radius: 999px; color: #fff; vertical-align: middle; }
+  .ok { background: #1e8e4f; } .mid { background: #c98a12; } .ng { background: #c0392b; } .na { background: #7a8799; }
+  .meta, .errors, footer { color: #5a6a85; font-size: .85rem; }
+  ul { margin: .5rem 0 0 1.1rem; padding: 0; font-size: .92rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bonk (BONK) 判定シート</h1>
+  <p class="meta">対象: その値動きは出来高・流動性・保有の広がりに裏づけがあるか ／ 生成: 2026-12-08 12:55 UTC</p>
+  <p>価格: $1.93e-06 ／ 24時間: -0.43% ／ 7日: -11.66%</p>
+  <p class="verdict">総合判定: 裏づけが弱い</p>
+  <p>弱い項目があり、合計スコアも非正です。 なお直近24時間の値動き自体が小さい（±3%未満）ため、この判定は「大きな動きへの裏づけ」ではなく平常時の材料の厚みを示します。</p>
+  <p class='errors'>取得できなかった項目: solana rpc getTokenLargestAccounts: HTTP Error 429: Too Many Requests</p>
+</header>
+<section><h2>出来高の裏づけ <span class="badge mid">限定的</span></h2><table><tr><th>24時間出来高</th><td>$17,642,465.00</td></tr><tr><th>時価総額</th><td>$169,626,066.00</td></tr><tr><th>回転率（出来高÷時価総額）</th><td>0.104</td></tr><tr><th>7日平均日次出来高</th><td>$26,786,196.69</td></tr><tr><th>24h出来高 ÷ 7日平均</th><td>0.66 倍</td></tr></table><ul><li>回転率 0.104 は基準 0.1 以上</li><li>直近24h出来高は7日平均の 0.66 倍</li></ul></section>
+<section><h2>流動性の裏づけ <span class="badge ng">弱い</span></h2><table><tr><th>上位プール数（取得分）</th><td>20</td></tr><tr><th>最大プールの流動性</th><td>$186,996.62</td></tr><tr><th>上位10プールの流動性合計</th><td>$675,078.18</td></tr><tr><th>流動性比率（÷時価総額）</th><td>0.004</td></tr></table><ul><li>流動性比率 0.0040 は基準 0.01 未満で薄い</li></ul></section>
+<section><h2>保有の広がり <span class="badge ok">裏づけあり</span></h2><table><tr><th>保有アドレス数（CoinGecko）</th><td>1,015,279</td></tr><tr><th>上位10保有者の集中度（CoinGecko）</th><td>41.0%</td></tr><tr><th>総供給量（Solana RPC）</th><td>87,994,262,176,925</td></tr><tr><th>上位20アカウント集中度（Solana RPC・独立確認）</th><td>判定不能</td></tr></table><ul><li>保有アドレス数 1,015,279 は広い（基準 100,000 以上）</li><li>上位10保有者の集中度 41.0% はやや集中</li></ul></section>
+<footer>
+  <p>判定基準（固定）: 回転率 強い≥0.1 / 弱い&lt;0.02、出来高トレンド 減速なし≥0.8倍 / 細り&lt;0.5倍、
+  流動性比率 厚い≥0.05 / 薄い&lt;0.01、保有アドレス 広い≥100,000 / 狭い&lt;10,000、
+  上位10集中度 分散≤30% / 集中&gt;60%。</p>
+  <p>データ出典: CoinGecko API（市場データ・保有者分布・DEXプール）、Solana公開RPC（供給量・大口アカウント）。取得できない項目は「判定不能」と表示し、推測で埋めていません。</p>
+  <p>Market and onchain data provided by the CoinGecko API. This sheet is a data summary, not investment advice.</p>
+</footer>
+</body>
+</html>

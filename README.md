@@ -78,6 +78,10 @@ Solscan page and GeckoTerminal pool page.
   The demo link is this repository: run `python3 server.py` for the web UI,
   or open the sample sheet under `docs/`.
 
+## Demo video
+
+1m41s walkthrough (unlisted YouTube): https://youtu.be/xD6dIA2xvGw
+
 ## Screenshots
 
 Web UI — paste a mint, get a verdict:

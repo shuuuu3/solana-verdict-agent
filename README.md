@@ -80,7 +80,7 @@ Solscan page and GeckoTerminal pool page.
 
 ## Demo video
 
-1m41s walkthrough (unlisted YouTube): https://youtu.be/xD6dIA2xvGw
+A 1m41s walkthrough video accompanies the hackathon submission.
 
 ## Screenshots
 
